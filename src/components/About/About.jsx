@@ -38,7 +38,7 @@ const About = () => {
         <div className="developer-card">
           <img src={sharmilaImg} alt="Developer" className="developer-img" />
           <div className="developer-info">
-            <h3>Sharmila Tatikonda</h3>
+            <h3>Pediredla Sravani</h3>
             <p>Front-end Developer</p>
           </div>
         </div>
@@ -49,7 +49,7 @@ const About = () => {
         <h2>Contact Me</h2>
         <div className="contact-info">
           <p>📍 Visakhapatnam, Andhra Pradesh, India</p>
-          <p>📧 Email: sharmila.tatikonda230704@gmail.com</p>
+          <p>📧 Email: srvanipediredla01@gmail.com</p>
           <p>📞 Phone: +91 1234567890</p>
         </div>
       </section>
